@@ -1,0 +1,10 @@
+---
+title: ""
+format: pdf
+---
+
+Epidemiología: Nivel Avanzado - Unidad 5
+
+Práctica regresión de Poisson
+
+En esta oportunidad les acercamos una base para practicar Regresión de Poisson y detectar la presencia de sobredispersión y exceso de ceros. Les recomendamos que intenten la resolución individual y consulten sus dudas con sus compañeros/as de grupo, y por supuesto en el foro, si no logran un consenso.
