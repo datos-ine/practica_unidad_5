@@ -1,7 +1,7 @@
 ### Dataset para la práctica de regresión Poisson
 ### Autora: Tamara Ricardo
 ### Fecha modificación:
-# 2025-09-17 10:34:19
+# 2025-09-17 11:48:41
 
 # Cargar paquetes ----------------------------------------------------------
 pacman::p_load(
@@ -165,4 +165,4 @@ datos <- casos |>
 
 
 # Guardar datos limpios --------------------------------------------------
-export(datos, file = "base_pois_lepto.txt")
+export(datos, file = "base_leptospirosis.txt")

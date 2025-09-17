@@ -9,8 +9,8 @@ pacman::p_load(
   gtsummary,
   skimr,
   janitor,
-  tidyverse,
-  update = TRUE
+  tidyverse
+  # update = TRUE
 )
 
 

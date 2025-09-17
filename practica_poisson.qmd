@@ -23,7 +23,7 @@ En esta oportunidad les acercamos una base para practicar Regresión de Poisson 
 
 pacman::p_load(rio, flextable, tidyverse)
 
-datos <- import("base_pois_lepto.txt") |>
+datos <- import("base_leptospirosis.txt") |>
   mutate(across(
     .cols = where(is.character) | anio | mes,
     .fns = ~ as.factor(.x)
@@ -36,7 +36,7 @@ La leptospirosis es una enfermedad zoonótica de distribución global, causada p
 
 En Argentina, la leptospirosis es una enfermedad de notificación obligatoria, siendo endémica en las provincias de Santa Fe, Entre Ríos y Buenos Aires. Estas zonas también experimentan brotes epidémicos en épocas de lluvias intensas, crecidas de ríos e inundaciones.
 
-El dataset "`base_pois_lepto.txt`" contiene registros de casos de leptospirosis reportados al Sistema Nacional de Vigilancia de la Salud (SNVS) en la provincia de Santa Fe durante el periodo 2014-2017. Los datos son una adaptación con fines didácticos de los analizados en @pujato2021 y en la tesis doctoral de la Dra. Tamara Ricardo [@ricardo2019].
+El dataset "`base_leptospirosis.txt`" contiene registros de casos de leptospirosis reportados al Sistema Nacional de Vigilancia de la Salud (SNVS) en la provincia de Santa Fe durante el periodo 2014-2017. Los datos son una adaptación con fines didácticos de los analizados en @pujato2021 y en la tesis doctoral de la Dra. Tamara Ricardo [@ricardo2019].
 
 Las variables del estudio son:
 
@@ -71,15 +71,17 @@ tibble(
   flextable() |>
   theme_vanilla() |>
   bg(bg = "#2F2E4E", part = "header") |>
-  color(color = "white", part = "header")
+  color(color = "white", part = "header") |>
+  padding(padding = 5, part = "all") |>
+  width(width = 1.5)
 
 ```
 
 ### Consignas de trabajo
 
--   Explorar si existen valores faltantes y tomar decisiones al respecto.
-
 -   Convertir las variables cualitativas a factor y chequear niveles de referencia.
+
+-   Evaluar si existen datos ausentes y/o categorías con pocas observaciones y tomar decisiones al respecto.
 
 -   Realizar el análisis bivariado de los datos: tanto para la relación entre variable dependiente y variables explicativas como entre variables explicativas.
 
